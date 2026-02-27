@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marii clasici ai literaturii române</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/animations.css">
+
+<style>
+/* ===== HEADER CU IMAGINE COMPLETĂ ===== */
+header {
+    position: relative;
+    text-align: center;
+    color: red;
+}
+
+header .header-img {
+    width: 100%;        /* ocupă toată lățimea */
+    height: auto;       /* păstrează proporțiile */
+    display: block;
+}
+
+header h1 {
+    position: absolute;
+    top: 20px;           /* distanță de sus, ajustează după cum vrei */
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2.5rem;
+    margin: 0;
+    z-index: 1;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+header button {
+    position: absolute;
+    top: 80px;          /* distanță sub titlu, ajustează după preferință */
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    border: none;
+    background-color: rgba(0,0,0,0.6);
+    color: white;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    z-index: 1;
+}
+
+header button:hover {
+    background-color: rgba(0,0,0,0.8);
+}
+</style>
+
+</head>
+<body>
+
+<!-- ================== NAVBAR ================== -->
+<nav class="navbar">
+    <div class="logo">Marii Clasici</div>
+    <div class="menu-toggle" id="menuToggle">☰</div>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Acasă</a></li>
+        <li><a href="#">Despre proiect</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- ================== HEADER CU IMG ================== -->
+<header>
+    <img src="desen.png" class="header-img" alt="Desen Mari Clasici">
+    <h1>Marii clasici ai literaturii române</h1>
+    
+</header>
+
+<!-- ================== SLIDESHOW ================== -->
+<section class="slideshow">
+    <img src="images/slide1.jpg" class="slide active">
+    <img src="images/slide2.jpg" class="slide">
+    <img src="images/slide3.jpg" class="slide">
+</section>
+
+<!-- ================== CARDURI AUTORI ================== -->
+<section class="container">
+
+    <div class="card fade-in">
+        <img src="eminescu.jpg" alt="Mihai Eminescu">
+        <h3>Mihai Eminescu</h3>
+        <p>Poet, jurnalist și prozator, considerat cea mai importantă voce poetică a literaturii române.</p>
+        <a href="eminescu.html" class="btn">Vezi detalii</a>
+    </div>
+
+    <div class="card fade-in">
+        <img src="creanga.jpg" alt="Ion Creangă">
+        <h3>Ion Creangă</h3>
+        <p>Prozator și povestitor, celebru pentru „Amintiri din copilărie” și poveștile populare românești.</p>
+        <a href="creanga.html" class="btn">Vezi detalii</a>
+    </div>
+
+    <div class="card fade-in">
+        <img src="caragiale.jpg" alt="I.L. Caragiale">
+        <h3>I.L. Caragiale</h3>
+        <p>Dramaturg și nuvelist, cunoscut pentru umorul său satiric și comediile de moravuri.</p>
+        <a href="caragiale.html" class="btn">Vezi detalii</a>
+    </div>
+
+    <div class="card fade-in">
+        <img src="slavici.jpg" alt="Ioan Slavici">
+        <h3>Ioan Slavici</h3>
+        <p>Prozator și jurnalist, cunoscut pentru romane realiste și nuvele inspirate din viața satului românesc.</p>
+        <a href="slavici.html" class="btn">Vezi detalii</a>
+    </div>
+
+</section>
+
+<!-- ================== FOOTER ================== -->
+<footer>
+    © 2026 - Numele tău - Proiect conversie profesională
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/slideshow.js"></script>
+
+</body>
+</html>

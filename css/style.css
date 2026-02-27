@@ -1,0 +1,122 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #e6f7f6;
+    transition: background 0.4s ease;
+}
+
+header {
+    background-color: #009688;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    margin: 0;
+}
+
+footer {
+    background-color: #009688;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #00796b;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #004d40;
+}
+
+.dark-mode {
+    background-color: #1e1e1e;
+    color: white;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between; /* logo în stânga, link-uri în dreapta */
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #2c3e50; /* culoarea navbar-ului */
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 15px; /* spațiu între butoane */
+}
+
+.navbar .nav-links li a {
+    text-decoration: none;
+    padding: 8px 15px;
+    background-color: #34495e;  /* culoare buton */
+    color: white;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    font-weight: 500;
+}
+
+.navbar .nav-links li a:hover {
+    background-color: #1abc9c; /* culoare hover */
+    transform: scale(1.05);
+}
+/* ===== NAVBAR STILIZAT ===== */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 30px;
+    background: linear-gradient(90deg, #1f2c3a, #2c3e50);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 25px;
+    background-color: rgba(255,255,255,0.15);
+    color: white;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.nav-links li a:hover {
+    background-color: #1abc9c;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+#author-name {
+    color: red;                 /* culoarea textului */
+    text-align: center;          /* centru orizontal */
+    font-size: 2.5rem;           /* dimensiunea titlului */
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.7); /* umbre pentru vizibilitate */
+}

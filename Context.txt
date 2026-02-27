@@ -1,0 +1,43 @@
+Context
+
+O instituție are o rețea de calculatoare în care sunt implementate o serie de servicii (DHCP, DNS, HTTP) pentru utilizatorii săi, aceștia având echipamentele conectate cu fir (reprezentate prin PC) sau fără fir (reprezentate prin Laptop). 
+
+Rețeaua locală este conectată la Internet prin intermediul unui furnizor de servicii (ISP) de la care a primit următoarele informații de configurare:
+
+adresa IPv4 a interfeței de pe Ruter conectate la ruterul ISP-ului este 89.43.174.142/30
+adresa IPv4 ce va fi utilizată pentru rețeaua locală este a șasea din cele 8 subrețele cu 32 de adrese IP, obținute după ce se face subnetting pe segmentul 208.112.222.0/24 împrumutând 3 biți din sufix.
+
+
+Cerințe
+
+1. Porniți echipamentele (dacă este necesar) și conectați-le pe cele care nu sunt încă interconectate:
+
+Switch, interfața Fa0/1 la Ruter, interfața Fa0/0
+Server Web, la Switch, interfața Fa0/2 
+Server DNS, la Switch, interfața Fa0/3 
+Server DHCP, la Switch, interfața Fa0/4 
+2. Configurați serverele (adresă, mască, default gateway și DNS) și ruterul (adresă și mască):
+
+Web - prima adresă alocabilă din segment 
+DNS - a doua adresă alocabilă din segment
+DHCP - a treia adresă alocabilă din segment
+Ruter - utima adresă alocabilă din segment
+3. Echipamentele utilizatorilor (PC și Laptop) vor primi adresele de la serverul DHCP. Configurați serverul DHCP astfel încât bazinul de adrese (serverPool) începe de la a cincea adresă alocabilă, numărul maxim de utilizatori fiind 15.
+
+4. Configurați pe Ruter o rută statică implicită către ruterul ISP-ului, folosind next-hop.
+
+5. Adăugați două înregistrări pe serverul DNS, una pentru serverul web propriu (www.myweb.ro), și una pentru serverul web extern (www.ugal.ro), care folosește adresa IPv4 193.231.148.245.
+
+6. Porniți serviciile corespunzătoare pe serverele Web, DNS și DHCP.
+
+7. Configurați serviciul NAT overload pe Ruter, astfel încât toate dispozitivele din rețeaua internă să folosească în exterior adresa interfeței de pe Ruter conectate la ruterul ISP-ului. Lista standard pentru controlul accesului va avea numărul 10 și va include o singură regulă.
+
+
+
+Verificare
+
+Verificați faptul că dispozitivele utilizatorilor (PC și Laptop) au primit configurațiile de rețea.
+
+Folosind comanda ping, verificați conectivitatea dispozitivelor utilizatorilor la serverele din rețeaua internă, la ruterul default gateway și la serverul web extern.
+
+Utilizând aplicația Browser, verificați accesul utilizatorilor de pe ambele dispozitive (PC și Laptop) la paginile web de pe serverele web (intern și extern).

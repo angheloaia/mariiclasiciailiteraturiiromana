@@ -1,0 +1,19 @@
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+header button {
+    margin-top: 15px;
+    padding: 8px 15px;
+    border: none;
+    background-color: white;
+    color: #009688;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
